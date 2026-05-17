@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ç♱ KANA</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Ç♱</h1>
+
+    <div class="score" id="score">0/0</div>
+
+    <div class="mode-buttons">
+      <button id="hiraganaBtn" class="active">Hiragana</button>
+      <button id="katakanaBtn">Katakana</button>
+    </div>
+
+    <div class="character" id="character">
+      あ
+    </div>
+
+    <input 
+      type="text" 
+      id="answerInput" 
+      placeholder="Digite a leitura..."
+      autocomplete="off"
+    >
+
+    <button id="checkBtn">Responder</button>
+
+    <div class="feedback" id="feedback"></div>
+
+    <button id="showAnswerBtn" class="secondary">
+      Mostrar resposta
+    </button>
+
+    <div class="answer-box" id="answerBox"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
